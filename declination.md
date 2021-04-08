@@ -1,1 +1,0 @@
-# Declination is hard to describe, has to do with angles
