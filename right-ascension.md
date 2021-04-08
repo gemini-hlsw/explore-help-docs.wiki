@@ -1,6 +1,7 @@
 # This is markdown
 
 Italics: _Some italics_
+
 Bold: **Bold**
 
 ```scala
