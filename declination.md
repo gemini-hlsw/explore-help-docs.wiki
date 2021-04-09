@@ -1,1 +1,1 @@
-# Somebody will explain what Declination is
+# Somebody will explain what Declination is please
